@@ -1,0 +1,138 @@
+MESHCAD DEMO SOFTWARE LICENSE AGREEMENT
+
+Last updated: July 22, 2026
+
+This License Agreement ("Agreement") is a legal agreement between you
+(either an individual or a single entity, "you" or "Licensee") and
+Mackloc Home Organization LLC, a Texas limited liability company
+("Mackloc," "we," "us," or "our"), governing your use of the MeshCAD
+demo software, including all associated files, media, and
+documentation (collectively, the "Software").
+
+BY INSTALLING, COPYING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE TO
+BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THESE
+TERMS, DO NOT INSTALL OR USE THE SOFTWARE.
+
+1. GRANT OF LICENSE
+
+Subject to your compliance with this Agreement, Mackloc grants you a
+limited, non-exclusive, non-transferable, revocable license to install
+and use the Software, in executable form only, solely for your own
+internal evaluation purposes during the Trial Period defined below.
+
+2. TRIAL PERIOD
+
+2.1 The Software is provided as a time-limited evaluation ("demo")
+version. Your license to use the Software expires fifteen (15) days
+after the Software's first launch on a given installation (the "Trial
+Period"), regardless of how frequently the Software is actually used
+during that time.
+
+2.2 During the Trial Period, the Software will display a "DEMO"
+watermark in its 3D viewport and other visual indicators of its
+evaluation status.
+
+2.3 After the Trial Period expires, the Software will refuse to
+launch. Continued use of the Software beyond the Trial Period requires
+a separate paid license from Mackloc. Contact sales@mackloc.com to
+inquire about a licensed copy.
+
+2.4 Mackloc does not guarantee the availability, timing, or terms of
+any future paid license offering.
+
+3. RESTRICTIONS
+
+You may not, and may not permit any third party to:
+
+  (a) copy, distribute, sublicense, rent, lease, sell, or otherwise
+      transfer the Software or any portion of it to any third party;
+
+  (b) reverse engineer, decompile, disassemble, or otherwise attempt
+      to discover the source code, underlying structure, ideas, or
+      algorithms of the Software, except to the extent such
+      restriction is expressly prohibited by applicable law
+      notwithstanding this limitation;
+
+  (c) modify, adapt, translate, or create derivative works based on
+      the Software;
+
+  (d) remove, alter, or obscure any proprietary notices, labels, or
+      marks (including the "DEMO" watermark) from the Software; or
+
+  (e) use the Software for any purpose other than internal evaluation
+      of its features and suitability for your needs.
+
+4. OWNERSHIP
+
+The Software is licensed, not sold. Mackloc and its licensors retain
+all right, title, and interest in and to the Software, including all
+intellectual property rights therein. This Agreement does not grant
+you any rights to trademarks, service marks, or trade names of
+Mackloc.
+
+5. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, AND NON-INFRINGEMENT. MACKLOC DOES NOT WARRANT THAT
+THE SOFTWARE WILL BE ERROR-FREE, UNINTERRUPTED, OR FREE OF DEFECTS, OR
+THAT ANY RESULTS, MEASUREMENTS, CALCULATIONS, GEOMETRY, MESH QUALITY
+ASSESSMENTS, OR OTHER OUTPUT PRODUCED BY THE SOFTWARE ARE ACCURATE,
+RELIABLE, OR SUITABLE FOR ANY ENGINEERING, DESIGN, ANALYSIS, OR OTHER
+PURPOSE.
+
+THE SOFTWARE IS A REVIEW AND VISUALIZATION UTILITY ONLY. IT IS NOT A
+SUBSTITUTE FOR, AND IS NOT INTENDED TO REPLACE, YOUR FINITE ELEMENT
+ANALYSIS PRE/POST-PROCESSOR, CAD SOFTWARE, OR PROFESSIONAL ENGINEERING
+JUDGMENT. YOU ARE SOLELY RESPONSIBLE FOR INDEPENDENTLY VERIFYING ANY
+DATA, MEASUREMENT, OR RESULT BEFORE RELYING ON IT FOR ANY ENGINEERING,
+SAFETY, REGULATORY, OR OTHER DECISION.
+
+6. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL
+MACKLOC BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+OR PUNITIVE DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES
+FOR LOSS OF PROFITS, DATA, BUSINESS INTERRUPTION, OR ANY ENGINEERING,
+DESIGN, OR SAFETY-RELATED DECISION MADE IN RELIANCE ON THE SOFTWARE)
+ARISING OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE
+SOFTWARE, EVEN IF MACKLOC HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES. MACKLOC'S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR
+RELATED TO THIS AGREEMENT OR THE SOFTWARE SHALL NOT EXCEED FIFTY
+DOLLARS ($50.00), AS THE SOFTWARE IS PROVIDED FREE OF CHARGE FOR
+EVALUATION PURPOSES.
+
+Some jurisdictions do not allow the exclusion or limitation of certain
+damages, so some of the above limitations may not apply to you.
+
+7. TERM AND TERMINATION
+
+This Agreement is effective until terminated. It terminates
+automatically, without notice, upon the earlier of (a) the expiration
+of the Trial Period, or (b) your breach of any term of this Agreement.
+Upon termination, you must cease all use of the Software and uninstall
+it from your systems. Sections 3 through 8 survive termination.
+
+8. GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Texas, without
+regard to its conflict-of-laws principles. Any dispute arising out of
+or relating to this Agreement shall be subject to the exclusive
+jurisdiction of the state and federal courts located in Texas.
+
+9. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between you and
+Mackloc regarding the Software and supersedes all prior or
+contemporaneous understandings regarding such subject matter. Mackloc
+reserves the right to modify this Agreement at any time; material
+changes will apply to versions of the Software released after such
+changes.
+
+10. CONTACT
+
+Questions about this Agreement or licensing inquiries may be directed
+to: sales@mackloc.com
+
+Mackloc Home Organization LLC
